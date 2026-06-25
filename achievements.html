@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Досягнення</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css\achievements.css">
+    <link rel="stylesheet" href="css\header.css">
+    <link rel="stylesheet" href="css\footer.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="divheader">
+            <h1 id="h1Id">Досягнення</h1>
+
+            <nav>
+                <a href="index.html">Головна</a>
+                <a href="about.html">Про мене</a>
+                <a href="achievements.html">Досягнення</a>
+            </nav>
+
+            <div id="divbuttonH">
+                <button id="themeBtn">🌙 Тема</button>
+            </div>
+        </div>
+    </header>
+    <div class="about" id="aboutpage3">
+        <div id="achievements">
+            <div id="achievementsPh2">
+                <h2>Мої проєкти</h2>
+                <div id="buttonhero2">
+                    <button id="colorBtn2">
+                        Підсвічування
+                    </button>
+                </div>
+            </div>
+            <div id="wrapperabout">
+                <div class="row-wrapper">
+
+                    <button class="nav left" onclick="scrollRow('row1', -1)">‹</button>
+
+                    <div class="projects-row">
+                        <div class="row-inner" id="row1">
+                            <a class="card" href="https://github.com/Illia1Sh/project1.git" target="_blank"
+                                style="background-image:url('pictures/gitpick1.png')">
+                                <span>Happy Birthday</span>
+                            </a>
+
+                            <a class="card" href="https://github.com/Illia1Sh/html1.git" target="_blank"
+                                style="background-image:url('pictures/gitpick2.png')">
+                                <span>Nature site</span>
+                            </a>
+
+                            <a class="card" href="https://github.com/Illia1Sh/practic1.git" target="_blank"
+                                style="background-image:url('pictures/gitpick3.png')">
+                                <span>C++ practic</span>
+                            </a>
+                            <a class="card" href="https://github.com/Illia1Sh" target="_blank"
+                                style="background-image:url('pictures/empty.png')">
+                                <span>empty</span>
+                            </a>
+                            <a class="card" href="https://github.com/Illia1Sh" target="_blank"
+                                style="background-image:url('pictures/empty.png')">
+                                <span>empty</span>
+                            </a>
+                            <a class="card" href="https://github.com/Illia1Sh" target="_blank"
+                                style="background-image:url('pictures/empty.png')">
+                                <span>empty</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <button class="nav right" onclick="scrollRow('row1', 1)">›</button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <hr id="abouthr">
+        <div id="achievementsformA">
+            <div id="achievementsformAh2">
+                <h2>Зв'язатися зі мною</h2>
+            </div>
+            <div id="achievementsformAform">
+                <form id="contactForm">
+
+                    <input type="text" id="name" placeholder="Ім'я">
+
+                    <input type="email" id="email" placeholder="Email">
+
+                    <textarea id="message" placeholder="Повідомлення"></textarea>
+
+                    <button type="submit">
+                        Надіслати
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Моє портфоліо
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

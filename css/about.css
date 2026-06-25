@@ -1,0 +1,127 @@
+.about {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 85.5vh;
+}
+
+#skillsA {
+    margin: 50px 50px 0 50px;
+    display: flex;
+    width: auto;
+    height: 260px;
+    position: relative;
+}
+
+#abouthr {
+    border: none;
+    height: 1px;
+    background-color: #20314e;
+}
+
+#skillsAh {
+    flex-direction: column;
+    width: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#skillsAt {
+    margin: auto 0;
+    width: 1600px;
+    padding: 10px;
+}
+
+#skillsAt ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#skillsAt li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#skillsAt img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+#factsA {
+    margin: 0 50px 50px 50px;
+    /* flex: 2; */
+    width: auto;
+    height: 400px;
+    display: flex;
+}
+
+#factsA table {
+    flex: 1;
+    margin: 10px;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+#factsA th,
+#factsA td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+    font-size: 18px;
+}
+
+#factsAth1 {
+    font-size: 20px !important;
+}
+
+#buttonhero1 {
+    /* margin: 50px 50px 0px 0px; */
+    position: relative;
+    left: -130px;
+    top: 100px;
+}
+
+#colorBtn1 {
+    cursor: pointer;
+    font-size: 15px;
+    background-color: transparent;
+    border: 2px solid #20314e;
+    border-radius: 10px;
+    padding: 3px;
+    transition: transform 0.2s, box-shadow 0.2s;
+
+    background: linear-gradient(90deg,
+            #00c6ff, #0072ff, #00ffcc);
+
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    0% {
+        background-position: 0% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+#colorBtn1:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px 1px rgba(185, 214, 255, .25);
+
+}

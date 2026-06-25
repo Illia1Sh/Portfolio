@@ -1,0 +1,67 @@
+header {
+    width: 100%;
+}
+
+#divheader {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 1px solid #20314e;
+}
+
+#h1Id {
+    -webkit-text-stroke: 0.5px rgb(129, 218, 248);
+    flex: 1;
+    font-size: 40px;
+    position: relative;
+}
+
+#divheader nav {
+    text-align: center;
+    flex: 1;
+    position: relative;
+}
+
+#divheader nav a {
+    display: inline-block;
+    transition: transform 0.3s, color 0.3s;
+    font-size: 25px;
+    color: var(--text);
+    text-decoration: none;
+    margin: 0 15px;
+
+}
+
+#divheader nav a:hover {
+    transform: scale(1.05);
+    color: #b9d6ff;
+}
+
+#divbuttonH {
+    text-align: right;
+    flex: 1;
+}
+
+#themeBtn {
+  
+    font-size: 20px;
+    position: relative;
+    width: 80px;
+    background: #15243d;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    transition: box-shadow 0.2s;
+}
+
+#divbuttonH button:hover {
+    box-shadow: 0 0 10px 5px rgba(185, 214, 255, .25);
+    transform: scale(1.04);
+}
